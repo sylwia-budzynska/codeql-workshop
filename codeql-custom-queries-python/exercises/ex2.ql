@@ -1,3 +1,5 @@
+// 2. Find all calls to os.system
+
 import python
 import semmle.python.ApiGraphs
 

@@ -1,3 +1,5 @@
+// 3. Find the first arguments to calls to os.system
+
 import python
 import semmle.python.ApiGraphs
 

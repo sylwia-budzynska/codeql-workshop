@@ -1,3 +1,5 @@
+// 1. Find all calls to functions from external libraries
+
 import python
 import semmle.python.ApiGraphs
 

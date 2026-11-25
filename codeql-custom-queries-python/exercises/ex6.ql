@@ -1,3 +1,5 @@
+// 6. Find data flows from sources to the first argument to os.system calls
+
 /**
  * @name Command injection in os.system sink
  * @kind path-problem

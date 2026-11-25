@@ -1,3 +1,5 @@
+// 4. Tranform your query that finds the calls to os.system into a CodeQL class
+
 import python
 import semmle.python.ApiGraphs
 
