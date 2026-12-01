@@ -280,9 +280,11 @@ def command_injection1():
 
 We will start by gradually building a query to detect `os.system` calls and afterwards a query for sources.
 
-### 1. Find all calls to functions from external libraries
+### 1. Find calls to functions from external libraries
 
 We can find all calls to functions from external libraries (not defined in the codebase) by using CodeQL's `ApiGraphs` module.
+
+Start by finding all calls to functions in external libraries, then use the `where` clause to filter the calls to only the ones in the `test-app` folder. Use the "Guidelines" section for step by step instructions. 
 
 Use the template below:
 ```codeql
@@ -290,6 +292,7 @@ import python
 import semmle.python.ApiGraphs
 
 from 	//TODO: fill me in. Start typing `API::` and press `Ctrl+Space` to see a list of available types. Name your variable `call`
+where   //TODO: fill me in. Type `call`, then a dot `.` right after `call` and press `Ctrl+Space` to see available predicates.
 select 	//TODO: fill me in
 ```
 Right click in the file area and choose "CodeQL: Run Query on Selected Database" to run the query.
